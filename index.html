@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PENTASTERIA — Satu Angkatan, Banyak Cerita</title>
+<meta name="description" content="Ruang digital keluarga besar PENTASTERIA.">
+<style>
+:root{--ink:#17142c;--purple:#6c35ff;--pink:#ff4fa3;--lime:#d7ff65;--cyan:#67e8f9;--paper:#f8f6ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#8c7cb9 1px,transparent 1px);background-size:22px 22px;z-index:-1}
+header{padding:22px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px}.logo{font-weight:1000;letter-spacing:.1em;font-size:1.1rem}.logo span{color:var(--purple)}nav a{color:inherit;text-decoration:none;margin-left:20px;font-size:.9rem;font-weight:700}
+.hero{padding:45px 6vw 70px;position:relative;overflow:hidden}.eyebrow{display:inline-block;background:var(--lime);padding:9px 14px;border-radius:30px;font-weight:800;font-size:.75rem;letter-spacing:.08em;transform:rotate(-2deg)}
+h1{font-size:clamp(3rem,9vw,8.3rem);line-height:.88;letter-spacing:-.08em;margin:25px 0 20px;font-weight:1000;max-width:1000px}h1 .color{color:var(--purple)}.hero p{font-size:1.15rem;max-width:560px;line-height:1.7;color:#625b79}.hero-art{position:absolute;right:5vw;top:90px;width:210px;height:210px;border-radius:40% 60% 55% 45%;background:linear-gradient(135deg,var(--pink),var(--purple));transform:rotate(18deg);opacity:.9;animation:float 5s ease-in-out infinite}.hero-art:after{content:"✦";position:absolute;color:var(--lime);font-size:100px;top:30px;left:60px}@keyframes float{50%{transform:translateY(-20px) rotate(28deg)}}.btn{border:0;border-radius:30px;background:var(--ink);color:white;padding:13px 20px;font-weight:800;cursor:pointer;text-decoration:none;display:inline-block}.btn.purple{background:var(--purple)}.section{padding:50px 6vw}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:25px}.section h2{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.06em;margin:0}.section-head p{max-width:360px;color:#6c657f;line-height:1.5}.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}.photo{margin:0;overflow:hidden;border-radius:24px;background:#ddd;position:relative;box-shadow:0 12px 30px #21124412}.photo:nth-child(1){grid-column:span 7}.photo:nth-child(2){grid-column:span 5}.photo:nth-child(3){grid-column:span 5}.photo:nth-child(4){grid-column:span 7}.photo img{width:100%;height:330px;object-fit:cover;display:block;transition:transform .6s}.photo:hover img{transform:scale(1.05)}.photo figcaption{position:absolute;bottom:0;left:0;right:0;padding:18px;color:white;font-weight:800;background:linear-gradient(transparent,#0009)}
+.links-wrap{background:var(--ink);color:white;border-radius:35px;padding:35px}.links-wrap h2{color:var(--lime)}.links-wrap .section-head p{color:#c5bddc}.link-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}.link-card{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px;background:#292440;border:1px solid #ffffff18;border-radius:18px;color:white;text-decoration:none;transition:.25s}.link-card:hover{background:var(--purple);transform:translateY(-3px)}.link-card b{font-size:1rem}.link-card small{display:block;color:#c9c1df;margin-top:5px}.arrow{font-size:1.4rem;color:var(--lime)}.admin-panel{display:none;margin:20px 0;padding:20px;background:#292440;border-radius:20px}.admin-panel.show{display:block}.admin-panel label{display:block;margin:8px 5px 0;font-size:.85rem;color:#c9c1df}.editor{border:1px solid #ffffff22;padding:15px;border-radius:15px;margin:15px 0}.editor h3{margin:5px 0 10px}.photo-choice{display:flex;align-items:center;gap:10px;margin:8px 0}.photo-choice img{width:70px;height:48px;object-fit:cover;border-radius:8px}.admin-panel input{padding:12px;border:0;border-radius:10px;margin:5px;max-width:100%}.admin-panel button{margin:5px}.delete{background:#ff4f79;color:white;border:0;padding:7px 10px;border-radius:12px;cursor:pointer}.link-card .delete{margin-left:5px}.footer{padding:50px 6vw;text-align:center}.footer .big{font-size:clamp(2rem,6vw,5rem);font-weight:1000;letter-spacing:-.07em;color:var(--purple)}.footer p{color:#746b88}.login{position:fixed;inset:0;background:#17142cf2;backdrop-filter:blur(12px);display:grid;place-items:center;z-index:10;padding:20px}.login-card{max-width:420px;width:100%;background:var(--paper);border-radius:28px;padding:35px;text-align:center;box-shadow:0 20px 80px #0005}.login-card h2{font-size:2.4rem;letter-spacing:-.06em;margin:10px}.login-card input{width:100%;padding:15px;border:2px solid #ddd4f7;border-radius:14px;margin:12px 0;font-size:1rem}.login-card .btn{width:100%}.error{color:#c52357;font-size:.9rem;min-height:22px}.tag{font-size:.8rem;color:#746b88}.toast{position:fixed;bottom:20px;right:20px;background:var(--lime);padding:12px 18px;border-radius:16px;font-weight:800;display:none;z-index:20}
+@media(max-width:700px){header{padding:20px 5vw}nav a{margin-left:10px;font-size:.8rem}.hero{padding:35px 5vw 55px}.hero-art{width:95px;height:95px;right:8vw;top:50px}.hero-art:after{font-size:45px;top:15px;left:28px}.section{padding:35px 5vw}.section-head{display:block}.gallery{display:block}.photo{margin-bottom:14px}.photo img{height:240px}.links-wrap{padding:24px;border-radius:25px}.section h2{margin-bottom:10px}}
+</style></head>
+<body>
+<div class="login" id="gate"><div class="login-card"><div class="eyebrow">RUANG ANGKATAN ✦</div><h2>Welcome to<br><span style="color:var(--purple)">PENTASTERIA</span></h2><p>Masukkan sandi angkatan untuk membuka kenangan kita.</p><input id="entryPass" type="password" placeholder="Sandi angkatan" autocomplete="current-password"><button class="btn purple" onclick="enterSite()">Masuk ke website ↗</button><div class="error" id="loginError"></div><p class="tag">A private little home for our big memories.</p></div></div>
+<header><div class="logo">PENTA<span>STERIA</span> ✦</div><nav><a href="#galeri">Galeri</a><a href="#links">Link angkatan</a><button class="btn" onclick="logout()" style="margin-left:12px;padding:9px 14px">Logout ↗</button></nav></header>
+<main>
+<section class="hero"><div class="hero-art"></div><span class="eyebrow">ONE CREW · COUNTLESS MEMORIES</span><h1>WE ARE<br><span class="color">PENTASTERIA.</span></h1><p>Satu angkatan, satu cerita. Tempat menyimpan momen, berbagi link penting, dan merayakan perjalanan yang kita lalui bareng.</p><a class="btn purple" href="#galeri">Lihat kenangan ↓</a></section>
+<section class="section" id="galeri"><div class="section-head"><div><span class="eyebrow">THE MEMORY LANE</span><h2>Kenangan kita.</h2></div><p>Foto-foto yang jadi bagian dari cerita besar PENTASTERIA. Scroll, senyum, lalu nostalgia lagi ✨</p></div>
+<div class="gallery">
+<figure class="photo" data-photo="0"><img src="assets/foto-malam.jpg" alt="Kumpul angkatan malam"><figcaption>Late night, loud laughs.</figcaption></figure>
+<figure class="photo" data-photo="1"><img src="assets/foto-kumpul.webp" alt="Foto bersama di dalam ruangan"><figcaption>All together, all good.</figcaption></figure>
+<figure class="photo" data-photo="2"><img src="assets/foto-angkatan.jpg" alt="Foto resmi angkatan"><figcaption>One batch. One bond.</figcaption></figure>
+<figure class="photo" data-photo="3"><img src="assets/foto-putih.webp" alt="Foto angkatan berpakaian putih"><figcaption>Memories in every frame.</figcaption></figure>
+</div></section>
+<section class="section" id="links"><div class="links-wrap"><div class="section-head"><div><span class="eyebrow">YOUR QUICK ACCESS</span><h2>Link corner ↗</h2></div><p>Kumpulan tautan penting buat seluruh angkatan. Link bisa ditambah atau dihapus lewat mode admin.</p></div>
+<div class="link-list" id="linkList"></div>
+<div class="admin-panel" id="adminPanel"><b>✦ Admin tools — kelola website</b><p class="tag">Tambah/hapus link, pilih foto yang dipajang, dan edit tulisan website.</p>
+<div class="editor"><h3>✍️ Edit tulisan website</h3>
+<label>Label kecil hero</label><input id="editEyebrow" placeholder="ONE CREW · COUNTLESS MEMORIES">
+<label>Judul utama</label><input id="editHeadline" placeholder="WE ARE PENTASTERIA.">
+<label>Deskripsi pembuka</label><input id="editIntro" placeholder="Tulisan pembuka...">
+<label>Judul galeri</label><input id="editGalleryTitle" placeholder="Kenangan kita.">
+<label>Deskripsi galeri</label><input id="editGalleryDesc" placeholder="Deskripsi galeri...">
+<label>Judul link corner</label><input id="editLinksTitle" placeholder="Link corner ↗">
+<label>Deskripsi link corner</label><input id="editLinksDesc" placeholder="Deskripsi link...">
+<label>Tulisan footer</label><input id="editFooter" placeholder="Made with memories...">
+<button class="btn purple" onclick="saveText()">Simpan tulisan</button></div>
+<div class="editor"><h3>📸 Pilih foto yang dipajang</h3><p class="tag">Centang foto yang ingin ditampilkan di galeri.</p><div id="photoChoices"></div><button class="btn purple" onclick="savePhotos()">Simpan pilihan foto</button></div>
+<p class="tag">Tambah link baru atau hapus link yang sudah ada.</p><input id="newTitle" placeholder="Nama link"><input id="newUrl" placeholder="URL (https://...)"><input id="newDesc" placeholder="Keterangan singkat"><button class="btn purple" onclick="addLink()">＋ Tambah link</button><button class="btn" onclick="adminLogout()">Keluar mode admin</button></div>
+<p style="margin-top:24px"><button class="btn" onclick="adminLogin()">⚙ Admin angkatan</button></p>
+</div></section></main>
+<footer class="footer"><div class="big">PENTA FOREVER.</div><p>Made with memories & a little bit of chaos. ✦</p><div class="logo">PENTASTERIA <span>2026</span></div></footer>
+<div class="toast" id="toast">Tersimpan ✦</div>
+<script>
+// Ganti kedua sandi ini sebelum membagikan website.
+const ENTRY_PASSWORD = "angkatan5";
+const ADMIN_PASSWORD = "dufah5piat";
+const defaultLinks = [
+ {title:"Google Drive Angkatan",url:"https://drive.google.com/",desc:"Folder dokumen & kenangan"},
+ {title:"Grup WhatsApp",url:"https://whatsapp.com/",desc:"Tempat ngobrol bareng"},
+ {title:"Instagram",url:"https://instagram.com/",desc:"Update dan momen angkatan"}
+];
+let links = JSON.parse(localStorage.getItem("pentaLinks") || "null") || defaultLinks;
+let isAdmin=false;
+const textDefaults={eyebrow:"ONE CREW · COUNTLESS MEMORIES",headline:"WE ARE PENTASTERIA.",intro:"Satu angkatan, satu cerita. Tempat menyimpan momen, berbagi link penting, dan merayakan perjalanan yang kita lalui bareng.",galleryTitle:"Kenangan kita.",galleryDesc:"Foto-foto yang jadi bagian dari cerita besar PENTASTERIA. Scroll, senyum, lalu nostalgia lagi ✨",linksTitle:"Link corner ↗",linksDesc:"Kumpulan tautan penting buat seluruh angkatan. Link bisa ditambah atau dihapus lewat mode admin.",footer:"Made with memories & a little bit of chaos. ✦"};
+const textKeys=["eyebrow","headline","intro","galleryTitle","galleryDesc","linksTitle","linksDesc","footer"];
+const textFields=["editEyebrow","editHeadline","editIntro","editGalleryTitle","editGalleryDesc","editLinksTitle","editLinksDesc","editFooter"];
+const savedText=JSON.parse(localStorage.getItem("pentaText")||"null")||{};
+const photoState=JSON.parse(localStorage.getItem("pentaPhotos")||"null")||[true,true,true,true];
+function applyText(){const t={...textDefaults,...savedText};document.querySelector(".hero .eyebrow").textContent=t.eyebrow;document.querySelector("h1").textContent=t.headline;document.querySelector(".hero p").textContent=t.intro;document.querySelector("#galeri h2").textContent=t.galleryTitle;document.querySelector("#galeri .section-head p").textContent=t.galleryDesc;document.querySelector("#links h2").textContent=t.linksTitle;document.querySelector("#links .section-head p").textContent=t.linksDesc;document.querySelector(".footer p").textContent=t.footer;}
+function logout(){sessionStorage.removeItem("pentaAccess");document.getElementById("gate").style.display="grid";document.getElementById("entryPass").value="";document.getElementById("loginError").textContent="";adminLogout()}
+function saveText(){textKeys.forEach((k,i)=>{const v=document.getElementById(textFields[i]).value.trim();if(v)savedText[k]=v});localStorage.setItem("pentaText",JSON.stringify(savedText));applyText();alert("Tulisan website berhasil disimpan di browser ini.")}
+function buildPhotoChoices(){const box=document.getElementById("photoChoices");box.innerHTML="";document.querySelectorAll(".photo").forEach((p,i)=>{const label=document.createElement("label");label.className="photo-choice";label.innerHTML=`<input type="checkbox" ${photoState[i]?"checked":""} data-photo-check="${i}"><img src="${p.querySelector("img").src}"><span>${p.querySelector("figcaption").textContent}</span>`;box.appendChild(label)})}
+function savePhotos(){document.querySelectorAll("[data-photo-check]").forEach(c=>photoState[Number(c.dataset.photoCheck)]=c.checked);localStorage.setItem("pentaPhotos",JSON.stringify(photoState));applyPhotos();alert("Pilihan foto tersimpan di browser ini.")}
+function applyPhotos(){document.querySelectorAll(".photo").forEach((p,i)=>p.style.display=photoState[i]?"":"none")}
+
+function enterSite(){if(document.getElementById("entryPass").value===ENTRY_PASSWORD){sessionStorage.setItem("pentaAccess","yes");document.getElementById("gate").style.display="none"}else document.getElementById("loginError").textContent="Sandi belum tepat. Coba lagi ya."}
+document.getElementById("entryPass").addEventListener("keydown",e=>{if(e.key==="Enter")enterSite()});
+if(sessionStorage.getItem("pentaAccess")==="yes")document.getElementById("gate").style.display="none";
+function renderLinks(){const list=document.getElementById("linkList");list.innerHTML="";links.forEach((l,i)=>{const a=document.createElement("a");a.className="link-card";a.href=l.url;a.target="_blank";a.rel="noopener noreferrer";a.innerHTML=`<div><b>${escapeHtml(l.title)}</b><small>${escapeHtml(l.desc||"Buka tautan")}</small></div><span class="arrow">↗</span>`;if(isAdmin){const d=document.createElement("button");d.className="delete";d.textContent="Hapus";d.onclick=e=>{e.preventDefault();links.splice(i,1);saveLinks()};a.appendChild(d)}list.appendChild(a)});document.getElementById("adminPanel").classList.toggle("show",isAdmin)}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function saveLinks(){localStorage.setItem("pentaLinks",JSON.stringify(links));renderLinks();const t=document.getElementById("toast");t.style.display="block";setTimeout(()=>t.style.display="none",1800)}
+function addLink(){const title=document.getElementById("newTitle").value.trim(),url=document.getElementById("newUrl").value.trim(),desc=document.getElementById("newDesc").value.trim();if(!title||!url){alert("Nama dan URL wajib diisi.");return}try{const u=new URL(url);if(!["http:","https:"].includes(u.protocol))throw 0}catch(e){alert("Masukkan URL valid, diawali https://");return}links.push({title,url,desc});saveLinks();document.getElementById("newTitle").value="";document.getElementById("newUrl").value="";document.getElementById("newDesc").value=""}
+function adminLogin(){const p=prompt("Masukkan password admin:");if(p===ADMIN_PASSWORD){isAdmin=true;renderLinks();buildPhotoChoices();textKeys.forEach((k,i)=>document.getElementById(textFields[i]).value=savedText[k]||textDefaults[k])}else if(p!==null)alert("Password admin salah.")}
+function adminLogout(){isAdmin=false;renderLinks()}
+renderLinks();
+</script>
+</body></html>
